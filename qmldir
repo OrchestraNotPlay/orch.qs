@@ -1,0 +1,8 @@
+singleton Theme Theme.qml
+Bar Bar.qml
+Workspaces Workspaces.qml
+Clock Clock.qml
+Battery Battery.qml
+Stat Stat.qml
+Stats Stats.qml
+Volume Volume.qml
